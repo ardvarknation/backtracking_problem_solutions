@@ -6,6 +6,15 @@ __pycache__/
 # C extensions
 *.so
 
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+
 # Distribution / packaging
 .Python
 build/
